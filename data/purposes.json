@@ -1,0 +1,14 @@
+[
+  {
+    "id": "commercial",
+    "name": "Commercial",
+    "enforcementModel": "nonRestrictive",
+    "description": "Marketing messages such as offers and promotions. Non-restrictive: send unless the contact point has opted out."
+  },
+  {
+    "id": "transactional",
+    "name": "Transactional",
+    "enforcementModel": "disabled",
+    "description": "Service messages such as account and terms updates. Consent checks are turned off."
+  }
+]

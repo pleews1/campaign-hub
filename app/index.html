@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-AU">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Campaign Hub</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<h1 class="brand"><span class="brand-mark" aria-hidden="true"></span>Campaign Hub</h1>
+			<p class="sample-badge">Sample data only</p>
+			<p class="as-of">Data as of <time id="as-of" data-testid="as-of"></time></p>
+		</header>
+
+		<main id="main">
+			<p id="status" class="status" role="status" data-testid="status"></p>
+
+			<section class="panel" aria-labelledby="segments-heading">
+				<h2 id="segments-heading">Segments</h2>
+				<p class="hint">Choose a segment to see who's in it and whether each person can be contacted for marketing.</p>
+
+				<div class="field">
+					<label for="segment-select">Segment</label>
+					<select id="segment-select" data-testid="segment-select"></select>
+				</div>
+
+				<p id="segment-description" class="segment-description"></p>
+				<ul id="segment-rules" class="rule-list" data-testid="segment-rules"></ul>
+				<p id="segment-count" class="count" aria-live="polite" data-testid="segment-count"></p>
+
+				<div class="table-wrap" tabindex="0" role="region" aria-labelledby="member-caption">
+					<table data-testid="member-table">
+						<caption id="member-caption">Segment members and their consent for marketing (Commercial purpose)</caption>
+						<thead>
+							<tr>
+								<th scope="col">Name</th>
+								<th scope="col">State</th>
+								<th scope="col">Loyalty tier</th>
+								<th scope="col">Last engaged</th>
+								<th scope="col">Email consent</th>
+								<th scope="col">SMS consent</th>
+							</tr>
+						</thead>
+						<tbody id="member-rows"></tbody>
+					</table>
+				</div>
+			</section>
+
+			<section class="panel" aria-labelledby="campaigns-heading">
+				<h2 id="campaigns-heading">Campaigns</h2>
+				<p class="hint">Choose a campaign to preview who it reaches and what the message says.</p>
+				<ul id="campaign-list" class="campaign-list" data-testid="campaign-list"></ul>
+			</section>
+
+			<section class="panel" id="preview" aria-labelledby="preview-heading" data-testid="campaign-preview">
+				<h2 id="preview-heading">Campaign preview</h2>
+				<div id="preview-body"></div>
+			</section>
+
+			<section class="panel" aria-labelledby="journeys-heading">
+				<h2 id="journeys-heading">Journeys</h2>
+				<ul id="journey-list" class="journey-list" data-testid="journey-list"></ul>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<p>Campaign Hub is a made-up app for training. Every name, email address and phone number in it is synthetic.</p>
+		</footer>
+
+		<script src="campaign-hub-data.js"></script>
+		<script src="segments.js"></script>
+		<script src="app.js"></script>
+	</body>
+</html>

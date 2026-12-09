@@ -1,0 +1,84 @@
+[
+  {
+    "id": "CMP-01",
+    "name": "Double coffee points week",
+    "segmentId": "SEG-01",
+    "channels": [
+      "email",
+      "sms"
+    ],
+    "purpose": "commercial",
+    "status": "draft",
+    "startDate": "2026-12-14",
+    "message": {
+      "subject": "Double points on every coffee this week",
+      "body": "Hi {firstName}, from Monday 14 December every coffee earns double points. Just scan your rewards card at the counter.",
+      "sms": "Double points on every coffee from Mon 14 Dec. Scan your rewards card at the counter. Reply STOP to opt out."
+    }
+  },
+  {
+    "id": "CMP-02",
+    "name": "Gold members' free car wash",
+    "segmentId": "SEG-02",
+    "channels": [
+      "email"
+    ],
+    "purpose": "commercial",
+    "status": "scheduled",
+    "startDate": "2026-12-09",
+    "message": {
+      "subject": "A free car wash, on us",
+      "body": "Hi {firstName}, thanks for being a gold member. Show this email at any car wash bay before 31 December for a free wash.",
+      "sms": null
+    }
+  },
+  {
+    "id": "CMP-03",
+    "name": "Summer road trip fuel saver",
+    "segmentId": "SEG-04",
+    "channels": [
+      "sms"
+    ],
+    "purpose": "commercial",
+    "status": "live",
+    "startDate": "2026-11-20",
+    "message": {
+      "subject": null,
+      "body": null,
+      "sms": "Road trip this summer? Save 6c a litre on your next fill when you scan your rewards card. Ends 31 Jan. Reply STOP to opt out."
+    }
+  },
+  {
+    "id": "CMP-04",
+    "name": "Winter wash bundle",
+    "segmentId": "SEG-03",
+    "channels": [
+      "email",
+      "sms"
+    ],
+    "purpose": "commercial",
+    "status": "completed",
+    "startDate": "2026-07-01",
+    "message": {
+      "subject": "Three winter washes for the price of two",
+      "body": "Hi {firstName}, keep the road grime off this winter. Buy two washes and get the third free until 31 August.",
+      "sms": "Winter wash bundle: buy 2 washes, get the 3rd free until 31 Aug. Reply STOP to opt out."
+    }
+  },
+  {
+    "id": "CMP-05",
+    "name": "Rewards terms update",
+    "segmentId": "SEG-04",
+    "channels": [
+      "email"
+    ],
+    "purpose": "transactional",
+    "status": "scheduled",
+    "startDate": "2026-12-18",
+    "message": {
+      "subject": "We're updating our rewards terms",
+      "body": "Hi {firstName}, we're making a few changes to the rewards program terms from 1 February. Here's a plain-English summary of what's changing.",
+      "sms": null
+    }
+  }
+]

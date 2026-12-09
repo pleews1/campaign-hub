@@ -1,0 +1,42 @@
+[
+  {
+    "id": "JRN-01",
+    "name": "Coffee club welcome",
+    "segmentId": "SEG-01",
+    "status": "live",
+    "steps": [
+      {
+        "type": "email",
+        "name": "Welcome to the coffee club"
+      },
+      {
+        "type": "wait",
+        "days": 3
+      },
+      {
+        "type": "sms",
+        "name": "Your first double-points coffee"
+      }
+    ]
+  },
+  {
+    "id": "JRN-02",
+    "name": "Gold member win-back",
+    "segmentId": "SEG-02",
+    "status": "draft",
+    "steps": [
+      {
+        "type": "email",
+        "name": "We miss you"
+      },
+      {
+        "type": "wait",
+        "days": 7
+      },
+      {
+        "type": "email",
+        "name": "A little something to welcome you back"
+      }
+    ]
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "CPC-001",
+    "contactPoint": "mia.nguyen@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2024-02-11",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-002",
+    "contactPoint": "0491 570 006",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2024-02-11",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-003",
+    "contactPoint": "liam.obrien@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-09-18",
+    "source": "Unsubscribe link"
+  },
+  {
+    "id": "CPC-004",
+    "contactPoint": "0491 570 156",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2025-01-20",
+    "source": "Preference centre"
+  },
+  {
+    "id": "CPC-005",
+    "contactPoint": "0491 570 157",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-02-03",
+    "source": "Reply STOP"
+  },
+  {
+    "id": "CPC-006",
+    "contactPoint": "noah.williams@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2022-11-30",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-007",
+    "contactPoint": "chloe.tan@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2025-05-21",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-008",
+    "contactPoint": "0491 570 159",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-11-02",
+    "source": "Reply STOP"
+  },
+  {
+    "id": "CPC-009",
+    "contactPoint": "jack.murphy@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-05-30",
+    "source": "Unsubscribe link"
+  },
+  {
+    "id": "CPC-010",
+    "contactPoint": "0491 570 110",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2024-09-03",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-011",
+    "contactPoint": "priya.patel@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-03-15",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-012",
+    "contactPoint": "lucas.rossi@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-08-14",
+    "source": "Unsubscribe link"
+  },
+  {
+    "id": "CPC-013",
+    "contactPoint": "zoe.papadopoulos@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2025-07-14",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-014",
+    "contactPoint": "the.parkers@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-10-29",
+    "source": "Unsubscribe link"
+  },
+  {
+    "id": "CPC-015",
+    "contactPoint": "0491 572 983",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-06-05",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-016",
+    "contactPoint": "hannah.lee@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2022-10-17",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-017",
+    "contactPoint": "0491 573 087",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-07-11",
+    "source": "Preference centre"
+  },
+  {
+    "id": "CPC-018",
+    "contactPoint": "daniel.costa@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-02-26",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-019",
+    "contactPoint": "0491 574 118",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-02-26",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-020",
+    "contactPoint": "ruby.singh@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2025-03-03",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-021",
+    "contactPoint": "ava.mitchell@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-06-22",
+    "source": "Preference centre"
+  },
+  {
+    "id": "CPC-022",
+    "contactPoint": "0491 575 789",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-06-22",
+    "source": "Preference centre"
+  },
+  {
+    "id": "CPC-023",
+    "contactPoint": "ava.mitchell@example.com",
+    "channel": "email",
+    "purpose": "transactional",
+    "status": "optedOut",
+    "updatedOn": "2026-06-22",
+    "source": "Preference centre"
+  },
+  {
+    "id": "CPC-024",
+    "contactPoint": "0491 576 398",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2024-07-01",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-025",
+    "contactPoint": "archie.thompson@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2022-12-24",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-026",
+    "contactPoint": "0491578957",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2022-12-24",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-027",
+    "contactPoint": "0491 578 888",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedOut",
+    "updatedOn": "2026-10-05",
+    "source": "Reply STOP"
+  },
+  {
+    "id": "CPC-028",
+    "contactPoint": "0491 579 212",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-01-31",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-029",
+    "contactPoint": "amelia.clarke@example.com",
+    "channel": "email",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-09-12",
+    "source": "Sign-up form"
+  },
+  {
+    "id": "CPC-030",
+    "contactPoint": "0491 579 455",
+    "channel": "sms",
+    "purpose": "commercial",
+    "status": "optedIn",
+    "updatedOn": "2023-09-12",
+    "source": "Sign-up form"
+  }
+]

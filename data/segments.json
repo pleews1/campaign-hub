@@ -1,0 +1,57 @@
+[
+  {
+    "id": "SEG-01",
+    "name": "Coffee lovers in NSW and ACT",
+    "description": "Contacts in NSW or the ACT who are interested in coffee.",
+    "rules": [
+      {
+        "field": "state",
+        "operator": "in",
+        "values": [
+          "NSW",
+          "ACT"
+        ]
+      },
+      {
+        "field": "interests",
+        "operator": "includes",
+        "value": "coffee"
+      }
+    ]
+  },
+  {
+    "id": "SEG-02",
+    "name": "Gold members",
+    "description": "Everyone on the gold loyalty tier.",
+    "rules": [
+      {
+        "field": "loyaltyTier",
+        "operator": "equals",
+        "value": "gold"
+      }
+    ]
+  },
+  {
+    "id": "SEG-03",
+    "name": "Car wash fans in Victoria",
+    "description": "Contacts in Victoria who are interested in car washes.",
+    "rules": [
+      {
+        "field": "state",
+        "operator": "equals",
+        "value": "VIC"
+      },
+      {
+        "field": "interests",
+        "operator": "includes",
+        "value": "car-wash"
+      }
+    ]
+  },
+  {
+    "id": "SEG-04",
+    "name": "All contacts",
+    "description": "Every contact in Campaign Hub.",
+    "rules": []
+  }
+]

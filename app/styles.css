@@ -1,0 +1,429 @@
+/* Campaign Hub styles. Plain CSS, no web fonts and no links to other websites. */
+
+:root {
+	--ink: #1f2340;
+	--ink-soft: #4a4f63;
+	--primary: #4b3fa8;
+	--primary-dark: #372d85;
+	--page: #faf8f4;
+	--panel: #ffffff;
+	--soft: #eef0f7;
+	--line: #d6d9e6;
+	--highlight: #f2a900;
+	--ok-text: #1d6b3a;
+	--ok-bg: #e3f3e8;
+	--stop-text: #9b1c1c;
+	--stop-bg: #fbe7e7;
+	--none-text: #4a4f63;
+	--none-bg: #eef0f4;
+	--radius: 12px;
+	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	color: var(--ink);
+	background: var(--page);
+	line-height: 1.5;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+}
+
+:focus-visible {
+	outline: 3px solid var(--primary);
+	outline-offset: 2px;
+}
+
+.skip-link {
+	position: absolute;
+	left: 1rem;
+	top: -3rem;
+	background: var(--panel);
+	padding: 0.5rem 1rem;
+	border-radius: var(--radius);
+	z-index: 10;
+}
+
+.skip-link:focus {
+	top: 1rem;
+}
+
+.site-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1rem;
+	padding: 1rem 1.5rem;
+	background: var(--ink);
+	color: #ffffff;
+}
+
+.brand {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin: 0;
+	font-size: 1.4rem;
+	font-weight: 700;
+}
+
+.brand-mark {
+	width: 1.4rem;
+	height: 1.4rem;
+	border-radius: 50%;
+	border: 4px solid var(--highlight);
+}
+
+.sample-badge {
+	margin: 0;
+	padding: 0.15rem 0.7rem;
+	border-radius: 999px;
+	background: var(--highlight);
+	color: var(--ink);
+	font-weight: 700;
+	font-size: 0.85rem;
+}
+
+.as-of {
+	margin: 0 0 0 auto;
+	font-size: 0.9rem;
+}
+
+main {
+	max-width: 72rem;
+	margin: 0 auto;
+	padding: 1rem;
+	display: grid;
+	gap: 1rem;
+}
+
+.status:empty {
+	display: none;
+}
+
+.status {
+	margin: 0;
+	padding: 0.75rem 1rem;
+	border-radius: var(--radius);
+	background: var(--stop-bg);
+	color: var(--stop-text);
+	font-weight: 600;
+}
+
+.panel {
+	min-width: 0;
+	background: var(--panel);
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	padding: 1rem 1.25rem 1.25rem;
+}
+
+.panel h2 {
+	margin: 0 0 0.25rem;
+}
+
+.hint {
+	margin: 0 0 1rem;
+	color: var(--ink-soft);
+}
+
+.field {
+	display: grid;
+	gap: 0.25rem;
+	max-width: 24rem;
+}
+
+label {
+	font-weight: 600;
+}
+
+select {
+	font: inherit;
+	padding: 0.5rem;
+	border: 1px solid var(--ink-soft);
+	border-radius: 8px;
+	background: var(--panel);
+	color: var(--ink);
+}
+
+.segment-description {
+	margin: 1rem 0 0.25rem;
+}
+
+.rule-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	padding: 0;
+	margin: 0 0 0.75rem;
+	list-style: none;
+}
+
+.rule-list li {
+	padding: 0.2rem 0.7rem;
+	border-radius: 999px;
+	background: var(--soft);
+	font-size: 0.9rem;
+}
+
+.count {
+	font-weight: 700;
+}
+
+.table-wrap {
+	overflow-x: auto;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.95rem;
+}
+
+caption {
+	text-align: left;
+	font-weight: 600;
+	padding-bottom: 0.5rem;
+}
+
+th,
+td {
+	text-align: left;
+	padding: 0.5rem;
+	border-bottom: 1px solid var(--line);
+	white-space: nowrap;
+}
+
+tbody th {
+	font-weight: 600;
+}
+
+.badge {
+	display: inline-block;
+	padding: 0.1rem 0.55rem;
+	border-radius: 999px;
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.badge-optedIn {
+	background: var(--ok-bg);
+	color: var(--ok-text);
+}
+
+.badge-optedOut {
+	background: var(--stop-bg);
+	color: var(--stop-text);
+}
+
+.badge-noRecord,
+.badge-noContactPoint {
+	background: var(--none-bg);
+	color: var(--none-text);
+}
+
+.badge-noContactPoint {
+	font-style: italic;
+}
+
+.campaign-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	gap: 0.75rem;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.campaign-card {
+	width: 100%;
+	height: 100%;
+	display: grid;
+	gap: 0.35rem;
+	justify-items: start;
+	text-align: left;
+	font: inherit;
+	color: var(--ink);
+	background: var(--panel);
+	border: 2px solid var(--line);
+	border-radius: var(--radius);
+	padding: 0.75rem 1rem;
+	cursor: pointer;
+}
+
+.campaign-card:hover {
+	border-color: var(--primary);
+}
+
+.campaign-card[aria-pressed='true'] {
+	border-color: var(--primary);
+	background: var(--soft);
+}
+
+.campaign-name {
+	font-weight: 700;
+}
+
+.campaign-meta {
+	color: var(--ink-soft);
+	font-size: 0.9rem;
+}
+
+.status-pill {
+	padding: 0.05rem 0.55rem;
+	border-radius: 999px;
+	font-size: 0.8rem;
+	font-weight: 700;
+	background: var(--none-bg);
+	color: var(--none-text);
+}
+
+.status-live {
+	background: var(--ok-bg);
+	color: var(--ok-text);
+}
+
+.status-scheduled {
+	background: var(--soft);
+	color: var(--primary-dark);
+}
+
+#preview-heading:focus {
+	outline: none;
+}
+
+.facts {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 0.25rem 1rem;
+	margin: 0 0 1rem;
+}
+
+.facts dt {
+	font-weight: 600;
+}
+
+.facts dd {
+	margin: 0;
+}
+
+.subheading {
+	margin: 1rem 0 0.5rem;
+}
+
+.audience-grid,
+.message-preview {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	gap: 0.75rem;
+}
+
+.audience-card,
+.email-preview,
+.sms-preview {
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	padding: 0.75rem 1rem;
+	background: var(--page);
+}
+
+.audience-card h5,
+.email-preview h5,
+.sms-preview h5 {
+	margin: 0 0 0.25rem;
+	font-size: 1rem;
+}
+
+.audience-count {
+	margin: 0;
+	font-size: 1.1rem;
+}
+
+.audience-count strong {
+	font-size: 1.6rem;
+}
+
+.audience-notes {
+	margin: 0.25rem 0 0.5rem;
+	padding-left: 1.1rem;
+	color: var(--ink-soft);
+}
+
+summary {
+	cursor: pointer;
+	color: var(--primary);
+	font-weight: 600;
+}
+
+.name-list {
+	columns: 2;
+	margin: 0.5rem 0 0;
+	padding-left: 1.1rem;
+}
+
+.email-subject {
+	margin: 0 0 0.5rem;
+}
+
+.sms-bubble {
+	margin: 0.5rem 0;
+	padding: 0.75rem 1rem;
+	border-radius: 18px 18px 18px 4px;
+	background: var(--soft);
+	max-width: 22rem;
+}
+
+.sms-length {
+	margin: 0;
+	color: var(--ink-soft);
+	font-size: 0.85rem;
+}
+
+.journey-list {
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	display: grid;
+	gap: 0.75rem;
+}
+
+.journey-name {
+	margin: 0 0 0.25rem;
+}
+
+.journey-steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.journey-steps li {
+	padding: 0.2rem 0.7rem;
+	border-radius: 999px;
+	background: var(--soft);
+	font-size: 0.9rem;
+}
+
+.site-footer {
+	max-width: 72rem;
+	margin: 0 auto;
+	padding: 0 1rem 2rem;
+	color: var(--ink-soft);
+	font-size: 0.9rem;
+}
+
+@media (max-width: 40rem) {
+	.as-of {
+		margin-left: 0;
+		width: 100%;
+	}
+
+	.name-list {
+		columns: 1;
+	}
+}

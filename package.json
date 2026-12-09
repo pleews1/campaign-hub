@@ -1,0 +1,14 @@
+{
+  "name": "campaign-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campaign Hub: a made-up marketing app for the Agentic Engineering Workshop role lanes. Sample data only.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:data": "node scripts/build-data.js"
+  }
+}
